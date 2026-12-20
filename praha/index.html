@@ -155,11 +155,11 @@
     line-height: 1.2;
   }
   figcaption span { font-size: 15px; color: var(--muted); }
+  figure img { object-position: 50% 20%; }
+  .more { margin-top: 32px; font-family: var(--serif); font-size: 24px; }
   @media (min-width: 760px) {
-    .grid { grid-template-columns: 1.25fr 1fr; grid-template-rows: auto auto; column-gap: 32px; row-gap: 40px; }
-    .grid figure:first-child { grid-row: span 2; }
-    .grid figure:first-child img { aspect-ratio: auto; height: calc(100% - 64px); }
-    .grid figure:not(:first-child) img { aspect-ratio: 3 / 2; }
+    .grid { grid-template-columns: repeat(3, 1fr); column-gap: 28px; }
+    .grid figure img { aspect-ratio: 3 / 4; }
   }
 
   /* ---------- informace (zatím rozmazané) ---------- */
@@ -242,14 +242,14 @@
   <section class="welcome">
     <div class="wrap">
       <h2>Vítej na palubě!</h2>
-      <p>Jsme moc rádi, že jedeš s&nbsp;námi. Čeká nás celý den jen pro nás: vlakem do Prahy, procházka městem, dobré jídlo a&nbsp;k&nbsp;tomu průvodce, který ví, kudy kam a&nbsp;proč.</p>
-      <p>Nemusíš nic plánovat ani nic hlídat. Jízdenky, přestupy i&nbsp;program máme na starost my. Ty si jen sedneš k&nbsp;oknu, necháš se vézt a&nbsp;budeš se dívat, jak se krajina mění v&nbsp;Prahu.</p>
+      <p>Jsme moc rádi, že jedeš s&nbsp;námi. Čeká nás celý den jen pro nás: vlakem do Prahy, procházka městem, dobré jídlo a&nbsp;k&nbsp;tomu průvodce, který ví, kudy kam.</p>
+      <p>Nemusíš nic plánovat ani nic hlídat. Jízdenky, přestupy i&nbsp;program máme na starost my. Ty si jen sedneš k&nbsp;oknu a&nbsp;necháš se vézt.</p>
       <p>A až budeš večer zase doma, budeš mít o&nbsp;čem vyprávět.</p>
 
       <div class="stub">
         <div class="stub-head"><span>Vstupenka</span><span>termín dle domluvy</span></div>
         <ul>
-          <li>Doprava tam i&nbsp;zpět</li>
+          <li>Dopravu tam i&nbsp;zpět</li>
           <li>Jídlo</li>
           <li>Profesionální průvodce</li>
         </ul>
@@ -264,19 +264,20 @@
         <figure>
           <img src="https://images.pexels.com/photos/17307596/pexels-photo-17307596.jpeg?auto=compress&cs=tinysrgb&w=1400"
                alt="Staroměstské náměstí s věží radnice" loading="lazy">
-          <figcaption><strong>Staroměstské náměstí</strong><span>Orloj, věže a&nbsp;srdce Starého Města</span></figcaption>
+          <figcaption><strong>Staroměstské náměstí</strong><span>Orloj a&nbsp;Týnský chrám</span></figcaption>
         </figure>
         <figure>
-          <img src="https://images.pexels.com/photos/17860633/pexels-photo-17860633.jpeg?auto=compress&cs=tinysrgb&w=1200"
+          <img src="https://images.pexels.com/photos/16922750/pexels-photo-16922750.jpeg?auto=compress&cs=tinysrgb&w=1200"
                alt="Tančící dům" loading="lazy">
-          <figcaption><strong>Tančící dům</strong><span>Dům, který tančí na nábřeží Vltavy</span></figcaption>
+          <figcaption><strong>Tančící dům</strong><span>Na Rašínově nábřeží</span></figcaption>
         </figure>
         <figure>
           <img src="https://images.pexels.com/photos/31557657/pexels-photo-31557657.jpeg?auto=compress&cs=tinysrgb&w=1200"
                alt="Petřín s rozhlednou a Hladovou zdí" loading="lazy">
-          <figcaption><strong>Petřín</strong><span>Zahrady, rozhledna a&nbsp;výhled na střechy Prahy</span></figcaption>
+          <figcaption><strong>Petřín</strong><span>Rozhledna a&nbsp;zahrady nad Malou Stranou</span></figcaption>
         </figure>
       </div>
+      <p class="more">A&nbsp;mnoho dalšího…</p>
     </div>
   </section>
 
